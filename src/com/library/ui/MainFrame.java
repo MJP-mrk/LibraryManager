@@ -125,8 +125,8 @@ public class MainFrame extends JFrame {
     }
 
     private void seedData() {
-        library.add(new Book("Effective Java", "Joshua Bloch", 2018));
-        library.add(new Magazine("National Geographic", 202, 2023));
+        library.add(new Book("Atomic Habits", "James Clear", 2018));
+        library.add(new Book("Rich Dad Poor Dad", "Robert Kiyosaki", 1997));
     }
 
     private void refreshTable(List<LibraryItem> items) {
